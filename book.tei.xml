@@ -1,0 +1,363 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>《肺字考》（京都大學富士川文庫 RB00004703，寫本） / Haijikō — A Japanese Manuscript on the Form of the Character 肺</title>
+        <editor>Chu, Chen-Yu</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Chu, Chen-Yu</publisher>
+        <date>2026-12-30</date>
+        <availability>
+          <p>CC BY 4.0 for editorial contributions only.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>『肺字考』（京都大学附属図書館所蔵）を翻刻・編集。 https://rmda.kulib.kyoto-u.ac.jp/item/rb00004703 神林粥著，館目未記抄年</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <ab>
+        <pb n="001" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p1"/>
+        <lb n="001L01"/>
+        <seg type="column" xml:id="u001L01">肺字考</seg>
+        <pb n="002" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p2"/>
+        <lb n="002L01"/>
+        <seg type="column" xml:id="u002L01">肺字考</seg>
+        <pb n="003" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p3"/>
+        <lb n="003L01"/>
+        <seg type="column" xml:id="u003L01">肺字考完</seg>
+        <pb n="004" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p4"/>
+        <lb n="004L01"/>
+        <seg type="column" xml:id="u004L01">肺字考</seg>
+        <lb n="004L02"/>
+        <seg type="column" xml:id="u004L02">磐城　神林〖弼〗著</seg>
+        <lb n="004L03"/>
+        <seg type="column" xml:id="u004L03">予カ知己ノ友ニ阿蘭ノ醫術ヲスル人</seg>
+        <lb n="004L04"/>
+        <seg type="column" xml:id="u004L04">アリ或トキ予ト五臓ノ形ヲ論シテ〖漢〗</seg>
+        <lb n="004L05"/>
+        <seg type="column" xml:id="u004L05">土ニテ肺ノ臓ハ両耳六葉アリ孔アリ</seg>
+        <lb n="004L06"/>
+        <seg type="column" xml:id="u004L06">テヨリ声ヲ出タス蓮華ヲウツムケタ</seg>
+        <lb n="004L07"/>
+        <seg type="column" xml:id="u004L07">ル形チノコトシトスル〖ヿ〗誤レリ肺臓</seg>
+        <lb n="004L08"/>
+        <seg type="column" xml:id="u004L08">ハ惰圓ニシテ瓜ヲ割リタルコトキモ</seg>
+        <lb n="004L09"/>
+        <seg type="column" xml:id="u004L09">ノニ膜カヽリテ左右ニ並フ蓮華ノ形</seg>
+        <lb n="004L10"/>
+        <seg type="column" xml:id="u004L10">チニアラスコレ觧體シテ見タルニア</seg>
+        <pb n="005" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p5"/>
+        <lb n="005R01"/>
+        <seg type="column" xml:id="u005R01">ラサル故ナリ阿蘭ニテハ觧體シテヨ</seg>
+        <lb n="005R02"/>
+        <seg type="column" xml:id="u005R02">ク〻其形状ヲ模スル故ニ誤リナシコ</seg>
+        <lb n="005R03"/>
+        <seg type="column" xml:id="u005R03">ノ一事ニテモ阿蘭ト〖漢〗土ト医術ノ精</seg>
+        <lb n="005R04"/>
+        <seg type="column" xml:id="u005R04">粗ヲ判スルニ足ルト予カ曰然ラス〖漢〗</seg>
+        <lb n="005R05"/>
+        <seg type="column" xml:id="u005R05">土ニテモ古ヱハ肺臓ヲ惰圓ノ形チニ</seg>
+        <lb n="005R06"/>
+        <seg type="column" xml:id="u005R06">シテ二ツ並ヒタルモノトセルヿ疑ヒ</seg>
+        <lb n="005R07"/>
+        <seg type="column" xml:id="u005R07">ナシ然ルヲ蓮華ノ形トスルモノハ後</seg>
+        <lb n="005R08"/>
+        <seg type="column" xml:id="u005R08">世ノ謬伝ナルヘシ予聞ク猿ノ肺ハ蓮</seg>
+        <lb n="005R09"/>
+        <seg type="column" xml:id="u005R09">華ノ形チスルトサレバ後世古伝ヲ失</seg>
+        <lb n="005R10"/>
+        <seg type="column" xml:id="u005R10">ヒ或ハ猿ノ肺ヲ見テ人ノ肺モカクノ</seg>
+        <lb n="005L01"/>
+        <seg type="column" xml:id="u005L01">如シト推シ當テニイヒタルモノニモ</seg>
+        <lb n="005L02"/>
+        <seg type="column" xml:id="u005L02">アルヘシ必ス後世ノ謬伝ニシテ古傳</seg>
+        <lb n="005L03"/>
+        <seg type="column" xml:id="u005L03">ニハアラサルナリ其証何ニトイフニ</seg>
+        <lb n="005L04"/>
+        <seg type="column" xml:id="u005L04">肺ノ文字ニテコレヲ知ルヘシ肺字肉</seg>
+        <lb n="005L05"/>
+        <seg type="column" xml:id="u005L05">ニ从ヒ巿ニ从フ凡ソ巿ニ从フ字ハ古</seg>
+        <lb n="005L06"/>
+        <seg type="column" xml:id="u005L06">人ノ衣ニ黻トイフアリテ其黻ノ象ヨ</seg>
+        <lb n="005L07"/>
+        <seg type="column" xml:id="u005L07">リ出ツコノ黻トイフモノハ前ニアテ</seg>
+        <lb n="005L08"/>
+        <seg type="column" xml:id="u005L08">ヽ膝ヲ蔽ヒ物ヲ拂フモノナリ〖黹〗ニ从</seg>
+        <lb n="005L09"/>
+        <seg type="column" xml:id="u005L09">フモノハ□ニテ即チ黻ノ象ナリ〖支〗ニ</seg>
+        <lb n="005L10"/>
+        <seg type="column" xml:id="u005L10">从フモノハ黻ノ左右ニワカレテ物ヲ</seg>
+        <pb n="006" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p6"/>
+        <lb n="006R01"/>
+        <seg type="column" xml:id="u006R01">拂フ声ニトルナリ故ニ韻書ニ黻音弗</seg>
+        <lb n="006R02"/>
+        <seg type="column" xml:id="u006R02">トモ〖撥〗トモアリ弗モ〖撥〗モ拂フ義ニテ</seg>
+        <lb n="006R03"/>
+        <seg type="column" xml:id="u006R03">音ハ即チ其声ナリ黻ヲマタ巿ニ作ル</seg>
+        <lb n="006R04"/>
+        <seg type="column" xml:id="u006R04">説文ニ巿〖鞸〗也上古衣蔽〔㆑〕前而已巿以〔〖コ〗〕象〔㆑〕</seg>
+        <lb n="006R05"/>
+        <seg type="column" xml:id="u006R05">之从〔㆑〕巾象〔㆓〕連帯之形〔㆒〕トアリコレ□ノ象</seg>
+        <lb n="006R06"/>
+        <seg type="column" xml:id="u006R06">ヲイフナリ又芾ニモ茀ニモ作ル詩ニ</seg>
+        <lb n="006R07"/>
+        <seg type="column" xml:id="u006R07">三百赤芾トマタ朱茀維皇トコノ黻巿</seg>
+        <lb n="006R08"/>
+        <seg type="column" xml:id="u006R08">茀芾ミナ同物ニテ凡ソ文字ノ弗ニ从</seg>
+        <lb n="006R09"/>
+        <seg type="column" xml:id="u006R09">ヒ巾ニ从ヒ非ニ从ヒ不ニ从ヒ友ニ从</seg>
+        <lb n="006R10"/>
+        <seg type="column" xml:id="u006R10">フモノ皆コノ黻ノ象ニシテ字音ハ即</seg>
+        <lb n="006L01"/>
+        <seg type="column" xml:id="u006L01">チ其声ナリ其ハコノ黻ノ章ニ□カク</seg>
+        <lb n="006L02"/>
+        <seg type="column" xml:id="u006L02">ノコトキモノアリコレヲ両己相背之</seg>
+        <lb n="006L03"/>
+        <seg type="column" xml:id="u006L03">象トイフコレ黻ノ前ヲ掩ヒ物ヲ拂ヒ</seg>
+        <lb n="006L04"/>
+        <seg type="column" xml:id="u006L04">左右分〖离〗スルノ象ヲウツスナリ弗モ</seg>
+        <lb n="006L05"/>
+        <seg type="column" xml:id="u006L05">非モ不モミナコノ□ノ象ナリ説文ニ</seg>
+        <lb n="006L06"/>
+        <seg type="column" xml:id="u006L06">□古弗字トアリ非ハ即チ□ノ略文ナ</seg>
+        <lb n="006L07"/>
+        <seg type="column" xml:id="u006L07">リ不字古ヱ□ニ作リ篆ニ□ニ作ル即</seg>
+        <lb n="006L08"/>
+        <seg type="column" xml:id="u006L08">チ□ノ象ナリ運筆モ草〖屑〗ノコトク丁</seg>
+        <lb n="006L09"/>
+        <seg type="column" xml:id="u006L09">ヲ先キニシ八ヲ後チニスヘシ然ルヲ</seg>
+        <lb n="006L10"/>
+        <seg type="column" xml:id="u006L10">説文ニ不〔〖ノ〗〕字鳥飛上翔不〔㆓〕下〔リ〕來〔㆒〕也从〔㆑〕一〔ニ〕一〔ハ〕</seg>
+        <pb n="007" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p7"/>
+        <lb n="007R01"/>
+        <seg type="column" xml:id="u007R01">猶〔㆑〕天也象形トアルハ穿鑿ニ過キテ大</seg>
+        <lb n="007R02"/>
+        <seg type="column" xml:id="u007R02">ヒニ誤ルサレハコレヨリシテ凡ソ〖芘〗</seg>
+        <lb n="007R03"/>
+        <seg type="column" xml:id="u007R03">隠スルノ義排列スルノ義分開スルノ</seg>
+        <lb n="007R04"/>
+        <seg type="column" xml:id="u007R04">義〖祓〗去スルノ義拒背スルノ義アル文</seg>
+        <lb n="007R05"/>
+        <seg type="column" xml:id="u007R05">字ハ往ゝミナコノ□ヨリ轉用シ來レ</seg>
+        <lb n="007R06"/>
+        <seg type="column" xml:id="u007R06">リ□〔丨〕□〔丨〕等ノ字弗ニ从ヒ□〔丨〕□〔丨〕等ノ字ハ</seg>
+        <lb n="007R07"/>
+        <seg type="column" xml:id="u007R07">巾ニ从フコレ皆衣類ナレハ〖芘〗隠スル</seg>
+        <lb n="007R08"/>
+        <seg type="column" xml:id="u007R08">ノ義ナリ衣ハ身ヲ隠ス具ナリ〔白〖虎〗通〕〔ニ衣ヲ〕</seg>
+        <lb n="007R09"/>
+        <seg type="column" xml:id="u007R09">〔隠トシ裳ヲ障トスインノイニ轉スル〕〔ヿハ書ノ〖壹〗戎衣ノ衣ハ殷ノ誤リトイ〕</seg>
+        <lb n="007R10"/>
+        <seg type="column" xml:id="u007R10">〔フ説〕〔アリ〕輩〔丨〕斐〔丨〕等ハ排列スルノ義ナリ胚〔丨〕杯〔丨〕</seg>
+        <lb n="007L01"/>
+        <seg type="column" xml:id="u007L01">等ハ分開スルノ義ナリ拂〔丨〕〖祓〗〔丨〕等ハ掃去</seg>
+        <lb n="007L02"/>
+        <seg type="column" xml:id="u007L02">スルノ義ナリ非〔丨〕不〔丨〕等ハ拒背スルノ義</seg>
+        <lb n="007L03"/>
+        <seg type="column" xml:id="u007L03">ナリ此等ノ文字ミナコノ黻ノ□ヨリ</seg>
+        <lb n="007L04"/>
+        <seg type="column" xml:id="u007L04">出テヽ其義ヲ轉用セルナリ此等ノ文</seg>
+        <lb n="007L05"/>
+        <seg type="column" xml:id="u007L05">字ミナコノ黻ノ□ヨリ出テヽ其義ヲ</seg>
+        <lb n="007L06"/>
+        <seg type="column" xml:id="u007L06">轉用セルナリコノ外八字ハ分開スル</seg>
+        <lb n="007L07"/>
+        <seg type="column" xml:id="u007L07">ノ義ニテコレ即チ□ノ省文ナリ篆ニ</seg>
+        <lb n="007L08"/>
+        <seg type="column" xml:id="u007L08">八ヲ□ニ作ル音ヲ〖撥〗トモ別トモスル</seg>
+        <lb n="007L09"/>
+        <seg type="column" xml:id="u007L09">ハ即チ□ノ左右ニ開キ物ヲ拂フ声ニ</seg>
+        <lb n="007L10"/>
+        <seg type="column" xml:id="u007L10">トル説文ニ八〔ハ〕別也象〔㆓〕分別相背之象〔㆒〕〔ニ〕ト</seg>
+        <pb n="008" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p8"/>
+        <lb n="008R01"/>
+        <seg type="column" xml:id="u008R01">アリ古文ニ別〔丨〕ヲ□〔丨〕ニ作ルモ八〔丨〕ト別〔丨〕ト</seg>
+        <lb n="008R02"/>
+        <seg type="column" xml:id="u008R02">音義通スル故ナリマタ篆ニハ別ヲ□</seg>
+        <lb n="008R03"/>
+        <seg type="column" xml:id="u008R03">ニ作ルモコノ□ノ象ナリコレニヨレ</seg>
+        <lb n="008R04"/>
+        <seg type="column" xml:id="u008R04">ハ凡テフツ〔丨〕ハツ〔丨〕ノ音アル文字ハヒ〔丨〕フ〔丨〕</seg>
+        <lb n="008R05"/>
+        <seg type="column" xml:id="u008R05">ハツ〔丨〕ヘツ〔丨〕ハイ〔丨〕皆通セサルヿナシイマ</seg>
+        <lb n="008R06"/>
+        <seg type="column" xml:id="u008R06">黻字音フツ〔丨〕ナリコレ友ヨリ出タル音</seg>
+        <lb n="008R07"/>
+        <seg type="column" xml:id="u008R07">ナレハ友〔丨〕ニフツ〔丨〕ハツ〔丨〕ノ音アルヿ知ル</seg>
+        <lb n="008R08"/>
+        <seg type="column" xml:id="u008R08">ヘシ□ハ即チ別ノ古字ニテ八ノ音ヨ</seg>
+        <lb n="008R09"/>
+        <seg type="column" xml:id="u008R09">リ出ツレハハツ〔丨〕ヘツ〔丨〕ノ音通スルヿ知</seg>
+        <lb n="008R10"/>
+        <seg type="column" xml:id="u008R10">ルヘシ弗〔丨〕ニヒ〔丨〕フツ〔丨〕ノ音アリ□〔丨〕沸〔丨〕ノ字</seg>
+        <lb n="008L01"/>
+        <seg type="column" xml:id="u008L01">ミナヒ〔丨〕ノ音ナレハ弗〔丨〕ニヒ〔丨〕ノ音アルヿ</seg>
+        <lb n="008L02"/>
+        <seg type="column" xml:id="u008L02">知ルヘシ非〔丨〕ニヒ〔丨〕ハイ〔丨〕ノ音アリ排〔丨〕輩〔丨〕等</seg>
+        <lb n="008L03"/>
+        <seg type="column" xml:id="u008L03">ノ字ミナハイ〔丨〕ノ音ナレハ非〔丨〕ニハイ〔丨〕ノ</seg>
+        <lb n="008L04"/>
+        <seg type="column" xml:id="u008L04">音アルヿ知ルヘシ不〔丨〕ニヒ〔丨〕ハイ〔丨〕ノ音ア</seg>
+        <lb n="008L05"/>
+        <seg type="column" xml:id="u008L05">リ丕〔丨〕否〔丨〕等ノ字ミナヒ〔丨〕ノ音ナレハ不〔丨〕ニ</seg>
+        <lb n="008L06"/>
+        <seg type="column" xml:id="u008L06">ヒ〔丨〕ノ音アルヿ知ルヘシ杯〔丨〕胚〔丨〕等ノ字ミ</seg>
+        <lb n="008L07"/>
+        <seg type="column" xml:id="u008L07">ナハイ〔丨〕ノ音ナレハ不〔丨〕ニハイ〔丨〕ノ音アル</seg>
+        <lb n="008L08"/>
+        <seg type="column" xml:id="u008L08">ヿ知ルヘシコレ等ノ文字ニヨリテコ</seg>
+        <lb n="008L09"/>
+        <seg type="column" xml:id="u008L09">レヲミレハヒ〔丨〕フ〔丨〕フツ〔丨〕ハツ〔丨〕ヘツ〔丨〕ハイ〔丨〕ノ</seg>
+        <lb n="008L10"/>
+        <seg type="column" xml:id="u008L10">音ハ互ヒニ通スルナリコレニテ後世</seg>
+        <pb n="009" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p9"/>
+        <lb n="009R01"/>
+        <seg type="column" xml:id="u009R01">文字ノ古音ヲ失ヒタルモノモ佗ノ字</seg>
+        <lb n="009R02"/>
+        <seg type="column" xml:id="u009R02">ニ其音ヲ假借シタルニテ却テ其字ノ</seg>
+        <lb n="009R03"/>
+        <seg type="column" xml:id="u009R03">本音ヲ存セルヿアルヲ知ルヘシサレ</seg>
+        <lb n="009R04"/>
+        <seg type="column" xml:id="u009R04">ハ肺モ肉ニ从ヒ巿ニ从フ字ナレハ肺</seg>
+        <lb n="009R05"/>
+        <seg type="column" xml:id="u009R05">臓ノ形チ古人文字ヲ制スルトキ早ク</seg>
+        <lb n="009R06"/>
+        <seg type="column" xml:id="u009R06">□カクノコトキモノト見タルヿ疑ヒ</seg>
+        <lb n="009R07"/>
+        <seg type="column" xml:id="u009R07">ナシサレド古人ハ蘭人ノコトク觧體</seg>
+        <lb n="009R08"/>
+        <seg type="column" xml:id="u009R08">シテ其形状ヲ摸セシニヤ聖人ノ知慮</seg>
+        <lb n="009R09"/>
+        <seg type="column" xml:id="u009R09">ニテモ想像シテソノ眞形ヲ摸スルヿ</seg>
+        <lb n="009R10"/>
+        <seg type="column" xml:id="u009R10">ハアタハサルヘシイカナルヿニテカ</seg>
+        <lb n="009L01"/>
+        <seg type="column" xml:id="u009L01">ク其精密ヲキハメタルニヤ凡慮ノ及</seg>
+        <lb n="009L02"/>
+        <seg type="column" xml:id="u009L02">ハサル〖所〗ナリ然ルヲ後世古傳ヲ失ヒ</seg>
+        <lb n="009L03"/>
+        <seg type="column" xml:id="u009L03">却テ阿蘭ノ説ヲ珍ラシキヿニ思ヒ取</seg>
+        <lb n="009L04"/>
+        <seg type="column" xml:id="u009L04">リハヤスハ〖所〗謂室中之賊トモイフヘ</seg>
+        <lb n="009L05"/>
+        <seg type="column" xml:id="u009L05">キモノナリサテ文字ニヨリテ古ヱヲ</seg>
+        <lb n="009L06"/>
+        <seg type="column" xml:id="u009L06">観察スルヿ此ノミニアラズ三代正朔</seg>
+        <lb n="009L07"/>
+        <seg type="column" xml:id="u009L07">ノコトキモ建寅ノ月ヲ正月トスルハハ</seg>
+        <lb n="009L08"/>
+        <seg type="column" xml:id="u009L08">夏后氏ノ正朔トノミ思ヘルハ誤リニ</seg>
+        <lb n="009L09"/>
+        <seg type="column" xml:id="u009L09">テコレ上古ノ制ナリサレドソノ間タ</seg>
+        <lb n="009L10"/>
+        <seg type="column" xml:id="u009L10">改朔セルヿモアリテ夏后氏ニ至テ再</seg>
+        <pb n="010" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p10"/>
+        <lb n="010R01"/>
+        <seg type="column" xml:id="u010R01">ヒ古制ニ復セシ故ニ後世ハコレヲ夏</seg>
+        <lb n="010R02"/>
+        <seg type="column" xml:id="u010R02">后氏ノ制トスルナルヘシ其証イカン</seg>
+        <lb n="010R03"/>
+        <seg type="column" xml:id="u010R03">トイフニ正月ヲ建寅ノ月トスレハ四</seg>
+        <lb n="010R04"/>
+        <seg type="column" xml:id="u010R04">月ハ〖己〗ニテ五月ハ午ナリ四ト〖己〗ト音</seg>
+        <lb n="010R05"/>
+        <seg type="column" xml:id="u010R05">通シ午ト五ト音通スルハコノ故ナリ</seg>
+        <lb n="010R06"/>
+        <seg type="column" xml:id="u010R06">〖己〗〔丨〕四〔丨〕音通ノヿハ前ニアケタル□ノ字</seg>
+        <lb n="010R07"/>
+        <seg type="column" xml:id="u010R07">ニテモ知ルヘシ□ヲ両己相背之象ト</seg>
+        <lb n="010R08"/>
+        <seg type="column" xml:id="u010R08">ス両己ナレハ八〔丨〕トナル故ニ□ヲ省テ</seg>
+        <lb n="010R09"/>
+        <seg type="column" xml:id="u010R09">八トスルナリコレ〖己〗〔丨〕四〔丨〕音通スルハ四</seg>
+        <lb n="010R10"/>
+        <seg type="column" xml:id="u010R10">月ハ建〖己〗ノ月ナルユヘナリサテ午ト</seg>
+        <lb n="010L01"/>
+        <seg type="column" xml:id="u010L01">五ト通用スルヿ最モ多シ午ハ南方ノ</seg>
+        <lb n="010L02"/>
+        <seg type="column" xml:id="u010L02">正位ニテ夏正ノ五月ハ建午ノ月ニテ</seg>
+        <lb n="010L03"/>
+        <seg type="column" xml:id="u010L03">一陰ノ生スル月ニテ陰陽交ルユヘ史</seg>
+        <lb n="010L04"/>
+        <seg type="column" xml:id="u010L04">記ニ午者交也陰陽交也トイフ五月五</seg>
+        <lb n="010L05"/>
+        <seg type="column" xml:id="u010L05">日ヲ端午トイフモ午ト五ト通スル故</seg>
+        <lb n="010L06"/>
+        <seg type="column" xml:id="u010L06">ナリ温〖度〗均ガ詩ニ午夜忽〖潸〗然トアル</seg>
+        <lb n="010L07"/>
+        <seg type="column" xml:id="u010L07">平夜ハ五夜ニテ五更ノヿナリコレミ</seg>
+        <lb n="010L08"/>
+        <seg type="column" xml:id="u010L08">ナ五ト午ト通スル故ナリ五ノ字古エ</seg>
+        <lb n="010L09"/>
+        <seg type="column" xml:id="u010L09">㐅ニ作ルコレ易ノ爻ヨリ出テヽ交互</seg>
+        <lb n="010L10"/>
+        <seg type="column" xml:id="u010L10">スルノ義ナリ篆ニ五ヲ□ニ作ルモ交</seg>
+        <pb n="011" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p11"/>
+        <lb n="011R01"/>
+        <seg type="column" xml:id="u011R01">互ノ象ナリサテ五字ハ离☲ノ卦ヲソ</seg>
+        <lb n="011R02"/>
+        <seg type="column" xml:id="u011R02">ノマヽ文字ニナシタルモノナリ㐅ハ</seg>
+        <lb n="011R03"/>
+        <seg type="column" xml:id="u011R03">即チ⚋ヲ交ヘタルニテ五ノ字ハ即チ</seg>
+        <lb n="011R04"/>
+        <seg type="column" xml:id="u011R04">□ニテ离卦ナリ後天ノ図离ハ南方ノ</seg>
+        <lb n="011R05"/>
+        <seg type="column" xml:id="u011R05">午位ニアタルユヘ午五通用シテ离卦</seg>
+        <lb n="011R06"/>
+        <seg type="column" xml:id="u011R06">ヲ五字トナシタルモノナリ後天図ニ</seg>
+        <lb n="011R07"/>
+        <seg type="column" xml:id="u011R07">テ八卦ヲ月ニ配スルニ震ヲ二月トシ</seg>
+        <lb n="011R08"/>
+        <seg type="column" xml:id="u011R08">离ヲ五月トシ兌ヲ八月トシ坎ヲ十一</seg>
+        <lb n="011R09"/>
+        <seg type="column" xml:id="u011R09">月トス〔艮巽坤乾ハ四隅ニア〕〔タリテ二卦ツヽ配ス〕コレ离ハ</seg>
+        <lb n="011R10"/>
+        <seg type="column" xml:id="u011R10">五月ニアタルユヘ离畫ヲソノマヽ文</seg>
+        <lb n="011L01"/>
+        <seg type="column" xml:id="u011L01">字ニトリテ□トセルナリサレハ後天</seg>
+        <lb n="011L02"/>
+        <seg type="column" xml:id="u011L02">ノ方位ハ文王ノ易トスレ〖氏〗文王ノ始</seg>
+        <lb n="011L03"/>
+        <seg type="column" xml:id="u011L03">制ニハアラス上古ヨリ自然ノ方位ニ</seg>
+        <lb n="011L04"/>
+        <seg type="column" xml:id="u011L04">テ文王ノコレヲ用ヒ玉フユヘ後世ハ</seg>
+        <lb n="011L05"/>
+        <seg type="column" xml:id="u011L05">コレヲ文王ノ易〖ト〗イフナリ猶建寅ノ</seg>
+        <lb n="011L06"/>
+        <seg type="column" xml:id="u011L06">正月ヲ夏后氏ノ用ヒ玉フユヘコレヲ</seg>
+        <lb n="011L07"/>
+        <seg type="column" xml:id="u011L07">夏后氏ノ正朔トスルカコトシコノ外</seg>
+        <lb n="011L08"/>
+        <seg type="column" xml:id="u011L08">周ノ制ニ四十ニシテ仕ヘ七十ニシテ</seg>
+        <lb n="011L09"/>
+        <seg type="column" xml:id="u011L09">致仕スルガコトキハ三十年ヲ一世ト</seg>
+        <lb n="011L10"/>
+        <seg type="column" xml:id="u011L10">スルナリコレモ周ノ始制ニハアラズ</seg>
+        <pb n="012" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p12"/>
+        <lb n="012R01"/>
+        <seg type="column" xml:id="u012R01">世ノ字ハ篆ニ□ニ作ルコレ三十ニ一</seg>
+        <lb n="012R02"/>
+        <seg type="column" xml:id="u012R02">ヲ沓シテ三十年一世ノ象ナリ〖蓋〗シ文</seg>
+        <lb n="012R03"/>
+        <seg type="column" xml:id="u012R03">字ハ古人ノ制作ナレハコレヨリ確証</seg>
+        <lb n="012R04"/>
+        <seg type="column" xml:id="u012R04">ハナシコレ等ノヿヲ考ヘテ肺モ文字</seg>
+        <lb n="012R05"/>
+        <seg type="column" xml:id="u012R05">ニヨリテソノ形状ヲ想像スヘシコレ</seg>
+        <lb n="012R06"/>
+        <seg type="column" xml:id="u012R06">証外ノ証ニシテコレヨリ確証ナルハ</seg>
+        <lb n="012R07"/>
+        <seg type="column" xml:id="u012R07">ナシ</seg>
+        <lb n="012R08"/>
+        <seg type="column" xml:id="u012R08">肺字考畢</seg>
+        <pb n="013" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p13"/>
+        <pb n="014" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p14"/>
+        <pb n="015" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004703/canvas/p15"/>
+      </ab>
+    </body>
+  </text>
+</TEI>
